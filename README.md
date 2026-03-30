@@ -14,3 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+Hey there! I'm Rajasree Kumaresan, a passionate MCA student (Class of 2027) who loves turning ideas into real-world applications. I enjoy building clean, functional web apps and constantly leveling up my problem-solving skills.
+
+🎓 Pursuing MCA — graduating 2027
+💻 Building projects with Java, Python, JavaScript, React, Django
+🌱 Currently deepening my knowledge in full-stack development
+🧩 I solve problems on LeetCode and HackerRank for fun (and pain)
+🚀 Always curious, always building
+
